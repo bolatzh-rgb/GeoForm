@@ -1,0 +1,290 @@
+.body {
+    background-color: #fffdf5;
+    font-family: "Raleway", sans-serif;
+}
+h1{
+    font-size: 60px;
+    font-weight: 800;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FIRST SECTION */
+
+.first-section {
+    width: 100%;
+    height: 256px;
+    background-color: #fffff5;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-left: 11%;
+    padding-right: 10%;
+}
+
+/* LEFT CONTENT */
+
+.left-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.left-content h1 {
+    font-size: 27px;
+    font-weight: 900;
+    line-height: 1.05;
+    color: #080808;
+    margin-bottom: 9px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 17px;
+    color: #111;
+    margin-left: 5px;
+    margin-bottom: 13px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-left: 5px;
+}
+
+.buttons a {
+    width: 147px;
+    height: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #000;
+    color: #fff;
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 8px;
+    font-weight: bold;
+
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.buttons a:hover {
+    background-color: #58a9d1;
+}
+
+
+
+.right-content {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-content img {
+    width: 100%;
+    max-width: 250px;
+    height: 225px;
+    object-fit: contain;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.first-section {
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+
+    background-color: #fffff5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    height: 75%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.left-content {
+    width: 45%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.left-content h1 {
+    font-size: clamp(35px, 4vw, 65px);
+    font-weight: 900;
+    line-height: 1.05;
+
+    color: #080808;
+
+    margin-bottom: 25px;
+}
+
+.description {
+    font-size: clamp(16px, 1.5vw, 22px);
+    line-height: 1.4;
+
+    color: #111;
+
+    margin-left: 8px;
+    margin-bottom: 25px;
+}
+
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+
+    gap: 13px;
+
+    margin-left: 8px;
+}
+
+.buttons a {
+    width: 290px;
+    height: 43px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #000;
+    color: #fff;
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.buttons a:hover {
+    background-color: #58a9d1;
+    transform: scale(1.04);
+}
+
+
+
+.right-content {
+    width: 50%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-content img {
+    width: 100%;
+    height: 100vh;
+
+    max-width: 550px;
+
+    object-fit: contain;
+}
+.i {
+    width: 100%;
+    height: 100vh;
+}
+#circles,
+#pyramid,
+#sphere,
+#shapes {
+    scroll-margin-top: 0;
+}
+
+
+@media (max-width: 700px) {
+
+    .first-section {
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .container {
+        width: 90%;
+        height: auto;
+
+        flex-direction: column;
+        justify-content: center;
+        gap: 25px;
+
+        padding: 40px 0;
+    }
+
+    .left-content {
+        width: 100%;
+    }
+
+    .left-content h1 {
+        font-size: 38px;
+    }
+
+    .right-content {
+        width: 100%;
+        height: 250px;
+    }
+
+    .right-content img {
+        max-width: 300px;
+    }
+
+    .buttons a {
+        width: 250px;
+    }
+}
